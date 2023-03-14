@@ -50,6 +50,7 @@ https://www.dropbox.com/scl/fo/4619d5qiknngk0njjgbgj/h?dl=0&rlkey=g3s6xbmu2i6nl3
         * Sum of the occurrence of following types of trackers: behaviour_event_listeners, canvas_fingerprinters, canvas_font_fingerprinters, cookies, fb_pixel_events, key_logging, session_recorders, third_party_trackers. 
         * the occurrence is calculated by counting values in the inspection.json file mentioned in the original blacklight collector repo: https://github.com/the-markup/blacklight-collector
         * if the value is 0, means the website is expired by the date the report was generated (2023.3.13)
+          * exceptions: https://jonesfornevada.com/ and https://www.lancewolfeformayor.com/ has no valid output
 
 
 
